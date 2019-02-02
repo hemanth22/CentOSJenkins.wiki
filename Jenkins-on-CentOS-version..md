@@ -10,6 +10,7 @@ and run below command to run jenkins docker in detached mode.
 
 after executing above command jenkins will running in `localhost:8080` or `127.0.0.1:8080`.  
 If you are using server with private then `private_ip_address:8080`.  
+
 __*How to use the customized docker.*__  
 
 `docker run -d --privileged -p 8080:8080 --name jenkins bitroid/centosjenkins:latest`
