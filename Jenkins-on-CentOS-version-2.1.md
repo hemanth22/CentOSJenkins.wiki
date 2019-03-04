@@ -17,3 +17,7 @@ __*How to use the customized docker.*__
 
 *Username:* __admin__  
 *Password:* __admin__
+
+__New feature:__  
+1. Added bulter to new version of centos docker.  
+2. [Bulter Tutorial link.](https://github.com/hemanth22/ansible-role-butler/wiki)  
