@@ -1,4 +1,4 @@
-### Welcome to the CentOSJenkins Version 2.1 wiki!
+### Welcome to the CentOSJenkins Version 2.0.1 wiki!
 
 First download the jenkins docker images using below command.  
  
