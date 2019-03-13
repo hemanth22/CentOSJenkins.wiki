@@ -1,6 +1,6 @@
 Welcome to the CentOSJenkins wiki!  
  
-Please find the different versions of jenkins for centos docker documents.  
+Please find the document for different versions of jenkins on docker based centos below. 
 
 # INDEX PAGE
 
