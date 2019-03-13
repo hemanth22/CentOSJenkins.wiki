@@ -2,7 +2,7 @@ Welcome to the CentOSJenkins wiki!
  
 Please find the different versions of jenkins for centos docker documents.  
 
-__INDEX__
+# INDEX PAGE
 
 1. [Latest Version](https://github.com/hemanth22/CentOSJenkins/wiki/How-to-launch-jenkins-install-centos-docker)  
 
