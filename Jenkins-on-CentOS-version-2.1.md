@@ -1,1 +1,1 @@
-Document move to new [link](https://github.com/hemanth22/CentOSJenkins/wiki/Jenkins-on-CentOS-version-2.0.1)
+Document moved to new [link](https://github.com/hemanth22/CentOSJenkins/wiki/Jenkins-on-CentOS-version-2.0.1)
