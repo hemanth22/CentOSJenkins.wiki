@@ -1,1 +1,1 @@
-->__Customized CentOS Jenkins__<-
+->Customized CentOS Jenkins<-
