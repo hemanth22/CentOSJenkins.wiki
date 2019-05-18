@@ -19,3 +19,6 @@ __Credentials__
 __New feature:__  
 
 Docker in Docker for jenkins docker image.  
+
+__How to test this image in play with docker.__
+
