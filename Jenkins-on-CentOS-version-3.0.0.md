@@ -22,3 +22,6 @@ Docker in Docker for jenkins docker image.
 
 __How to test this image in play with docker.__
 
+Use below command to download jenkins and follow the instructions.
+
+`wget -O- https://git.io/JenkinsDInD | sh`
