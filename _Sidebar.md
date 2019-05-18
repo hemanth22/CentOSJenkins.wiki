@@ -6,6 +6,6 @@
 
 [V2.0.1](https://github.com/hemanth22/CentOSJenkins/wiki/Jenkins-on-CentOS-version-2.0.1)  
 
-[V3.0.0](https://github.com/hemanth22/CentOSJenkins/wiki/Jenkins-on-CentOS-version-3.0.0) 
+[V3.0.0 (Current)](https://github.com/hemanth22/CentOSJenkins/wiki/Jenkins-on-CentOS-version-3.0.0) 
 
 [Troubleshooting document](https://github.com/hemanth22/ansible-role-butler/wiki/Bulter-common-error-troubleshooting-tips.)  :wrench:
