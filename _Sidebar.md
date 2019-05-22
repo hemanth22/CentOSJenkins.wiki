@@ -1,3 +1,5 @@
+[Video Tutorial](https://github.com/hemanth22/CentOSJenkins/wiki/Video-Tutorial)  
+
 [Master](https://github.com/hemanth22/CentOSJenkins/wiki/)  
 
 [V1.0.0](https://github.com/hemanth22/CentOSJenkins/wiki/Jenkins-on-CentOS-version.)  
