@@ -19,7 +19,7 @@ __Credentials__
 __New feature:__  
 
 - Added docker-compose. 
-- configured docker acess.   
+- configured docker access.   
 - Bcrypt.  
 
 __How to test this image in play with docker.__  
