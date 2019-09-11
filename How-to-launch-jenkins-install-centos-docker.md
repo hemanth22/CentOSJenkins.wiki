@@ -14,4 +14,10 @@ If you are using server with private then `private_ip_address:8080`.
 __*Credentials*__
 
 *Username:* __admin__  
-*Password:* __admin__
+*Password:* __admin__  
+
+__Badges__  
+
+[![](https://images.microbadger.com/badges/image/bitroid/centosjenkins.svg)](https://microbadger.com/images/bitroid/centosjenkins "Get your own image badge on microbadger.com")
+
+[![](https://images.microbadger.com/badges/version/bitroid/centosjenkins.svg)](https://microbadger.com/images/bitroid/centosjenkins "Get your own version badge on microbadger.com")
