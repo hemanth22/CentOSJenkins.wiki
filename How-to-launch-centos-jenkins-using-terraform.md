@@ -36,7 +36,7 @@ resource "docker_container" "jenkinsx" {
   }
 
   ports {
-    external = 8082
+    external = 8080
     internal = 8080
     protocol = "tcp"
   }
