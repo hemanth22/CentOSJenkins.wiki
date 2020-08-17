@@ -41,6 +41,14 @@ resource "docker_container" "jenkinsx" {
     protocol = "tcp"
   }
 }
+
+output "docker_port" {
+  value = docker_container.jenkinsx.ports[0].external
+}
+
+output "ip_address" {
+  value = docker_container.jenkinsx.ports[0].ip
+}
 ```
 
 __Commands to execute:__  
