@@ -1,4 +1,7 @@
+__Pre-requisite__  
 
+- Install latest version of terraform - v0.13.0
+- docker
 
 __Copy paste below terraform code in the filename: `main.tf`__  
 
@@ -53,7 +56,7 @@ Command to check the plan
 ```
 terraform plan
 ```
-Command to execute the terraform code
+Command to execute the terraform code, this command will download the docker image, if it not available in the local system.  
 ```
 terraform apply --auto-approve
 ```
