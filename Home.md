@@ -16,4 +16,6 @@ Please find the document for different versions of jenkins on docker based cento
 
 1. [Version 3.1.0](https://github.com/hemanth22/CentOSJenkins/wiki/Jenkins-on-CentOS-version-3.1.0)  
 
+1. [Version 3.2.0](https://github.com/hemanth22/CentOSJenkins/wiki/Jenkins-on-CentOS-version-3.2.0)  
+
 1. [Troubleshooting document](https://github.com/hemanth22/ansible-role-butler/wiki/Bulter-common-error-troubleshooting-tips.)  :wrench:
