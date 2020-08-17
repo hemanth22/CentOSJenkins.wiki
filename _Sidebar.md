@@ -14,6 +14,6 @@
 
 [V3.2.0 (Current)](https://github.com/hemanth22/CentOSJenkins/wiki/Jenkins-on-CentOS-version-3.2.0)  
 
-[Terraform](https://github.com/hemanth22/CentOSJenkins/wiki/How-to-launch-centos-jenkins-using-terraform)
+[Terraform](https://github.com/hemanth22/CentOSJenkins/wiki/How-to-launch-centos-jenkins-using-terraform)  
 
 [Troubleshooting document](https://github.com/hemanth22/ansible-role-butler/wiki/Bulter-common-error-troubleshooting-tips.)  :wrench:
